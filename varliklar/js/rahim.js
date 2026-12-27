@@ -1,4 +1,4 @@
-// 4. sayfa: insanın ana rahmindeki serüveni, döllenmeden doğuma on aşama.
+// 3. sayfa: insanın ana rahmindeki serüveni, döllenmeden doğuma on aşama.
 // Görselin sağ yarısına dokununca sonraki, sol yarısına dokununca önceki aşama gelir. Hiç dokunulmazsa sıra kendiliğinden ilerler;
 // ilk dokunuştan sonra yalnız dokununca değişir.
 // Görüntüler önceden çizilmiş, kesintisiz dönen kısa videolardır (varliklar/video/rahim-*); yazılar burada, videonun üstüne yazılır ve

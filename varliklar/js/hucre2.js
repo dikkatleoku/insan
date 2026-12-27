@@ -1,4 +1,4 @@
-// 3. sayfa: hücrenin içindeki faaliyetler, gerçekçi sürüm (2. sayfayla aynı anlatım).
+// 2. sayfa: hücrenin içindeki faaliyetler, gerçekçi sürüm (1. sayfayla aynı anlatım).
 // Görünümler: 0 bütün hücre · 1 ribozom · 2 kinezin · 3 ATP sentaz. Tıklayınca sıradakine geçer.
 // Görüntüler önceden çizilmiş, kesintisiz dönen kısa videolardır (varliklar/video); yazılar burada, videonun üstüne yazılır ve
 // videodaki yerlerini izler (hucre2veri.js). Hepsini araclar/hucre3b üretir.

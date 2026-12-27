@@ -130,6 +130,3 @@ Sahne.yildizlar = function (tohum, n) {
   while (l.length < n) l.push([r() * 904, r() * 496, 0.35 + Math.pow(r(), 4) * 1.3, r() * 2 * Math.PI, 0.4 + r() * 1.4, r()]);
   return l;
 };
-
-// mr-ders'ten alınan görsel (proton.js) iki dillidir; bu sunumda Türkçesi seçilir.
-window.manaL = function (tr) { return Array.isArray(tr) ? tr[0] : tr; };
