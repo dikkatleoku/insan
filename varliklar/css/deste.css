@@ -41,6 +41,7 @@ body { font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif; color: v
 .isim p:only-child { margin: 0; font-size: clamp(1rem, 2.2cqw, 2.1rem); }        /* isim yoksa yalnız âyet */
 .isim-ar { flex: 0 1 auto; max-width: 40%; font-family: "Amiri", "Traditional Arabic", "Noto Naskh Arabic", serif; font-size: clamp(1.25rem, 3.3cqw, 3.1rem); line-height: 1.75; color: var(--altin); text-align: right; text-wrap: balance; }
 
+.isim:has(p:only-child) .isim-ar { padding-top: .35em; }        /* tek satır âyette durak işareti üst çizgiye değmesin */
 .isim-ar.tek { flex: none; max-width: none; white-space: nowrap; font-size: clamp(1rem, 2.5cqw, 2.4rem); }        /* uzun âyet tek satırda */
 .isim-ar span { white-space: nowrap; }        /* âyet yalnız durak yerinden bölünsün */
 
